@@ -1,6 +1,6 @@
 # XAUUSD PHASE II - DATA RECEIPT & DIGEST
 
-Run: phase2_digest.py (python 3.12.14) at 2026-12-09 08:21:49 UTC. Input dir: `/workspace/XAUUSD`. Files found: 9.
+Run: phase2_digest.py (python 3.12.14) at 2026-12-09 08:30:17 UTC. Input dir: `/workspace/XAUUSD`. Files found: 10.
 
 ## MANIFEST
 
@@ -12,13 +12,14 @@ Run: phase2_digest.py (python 3.12.14) at 2026-12-09 08:21:49 UTC. Input dir: `/
 | CCMonthCapture XAUUSD h4 20200520-20261203.csv | 581777 | bd78cb906b3d9114d76be85ab3e8e113 | 10126 | 2020-05-20 05:00:00 | 2026-12-03 22:00:00 | h4 | 2020-2026 | 2020-05-20 05:00:00 .. 2026-12-03 22:00:00 | XAUUSD |
 | CCMonthCapture XAUUSD t100 20210101-20261105.csv | 104718690 | 4495fd3b0ec84fb85e4839aae26e42e7 | 1887702 | 2021-01-03 23:02:55 | 2026-11-05 21:57:48 | t100 | 2021-2026 | 2021-01-03 23:02:55 .. 2026-11-05 21:57:48 | XAUUSD |
 | CCMonthCapture XAUUSD t100 20261105-20261203.csv | 3199441 | 69a199716902fddae0cfec9c6c39f738 | 57631 | 2026-11-05 00:00:35 | 2026-12-03 23:58:56 | t100 | 2026 | 2026-11-05 00:00:35 .. 2026-12-03 23:58:56 | XAUUSD |
+| CCMonthCapture XAUUSD t100 20261112-20261209.csv | 2477507 | d044efb641440468423bebed95d558f6 | 44627 | 2026-11-12 00:00:27 | 2026-12-03 23:58:56 | t100 | 2026 | 2026-11-12 00:00:27 .. 2026-12-03 23:58:56 | XAUUSD |
 | CCMonthCapture XAUUSD t500 20201002-20261113.csv | 21669199 | 67f765b223fe7698f0ca292116842292 | 390619 | 2020-10-02 00:05:02 | 2026-11-13 21:56:08 | t500 | 2020-2026 | 2020-10-02 00:05:02 .. 2026-11-13 21:56:08 | XAUUSD |
 | CCMonthCapture XAUUSD t500 20210101-20261113.csv | 21108053 | e03e992693d931d3bd1a0ffa386050d1 | 380509 | 2021-01-03 23:05:32 | 2026-11-13 21:56:08 | t500 | 2021-2026 | 2021-01-03 23:05:32 .. 2026-11-13 21:56:08 | XAUUSD |
 | CCMonthCapture XAUUSD t750 20261105-20261203.csv | 426499 | b1c1557d0a0299edaf2d8cbe62b3ccc3 | 7684 | 2026-11-05 00:03:42 | 2026-12-03 23:55:57 | t750 | 2026 | 2026-11-05 00:03:42 .. 2026-12-03 23:55:57 | XAUUSD |
 
 - **d1**: 7435 rows (2 files), 1998-04-21 21:00:00 .. 2026-12-03 22:00:00; overlap 0/0 identical, 0 conflicts.
 - **h4**: 19166 rows (2 files), 2014-07-11 05:00:00 .. 2026-12-03 22:00:00; overlap 10005/10005 identical, 0 conflicts.
-- **t100**: 1942406 rows (2 files), 2021-01-03 23:02:55 .. 2026-12-03 23:58:56; overlap 2927/2927 identical, 0 conflicts.
+- **t100**: 1942406 rows (3 files), 2021-01-03 23:02:55 .. 2026-12-03 23:58:56; overlap 47554/47554 identical, 0 conflicts.
 - **t500**: 390619 rows (2 files), 2020-10-02 00:05:02 .. 2026-11-13 21:56:08; overlap 380509/380509 identical, 0 conflicts.
 - **t750**: 7684 rows (1 file), 2026-11-05 00:03:42 .. 2026-12-03 23:55:57; overlap 0/0 identical, 0 conflicts.
 
@@ -30,6 +31,7 @@ Run: phase2_digest.py (python 3.12.14) at 2026-12-09 08:21:49 UTC. Input dir: `/
 - CCMonthCapture XAUUSD h4 20200520-20261203.csv: 7 fields date,time,O,H,L,C,V confirmed
 - CCMonthCapture XAUUSD t100 20210101-20261105.csv: 7 fields date,time,O,H,L,C,V confirmed
 - CCMonthCapture XAUUSD t100 20261105-20261203.csv: 7 fields date,time,O,H,L,C,V confirmed
+- CCMonthCapture XAUUSD t100 20261112-20261209.csv: 7 fields date,time,O,H,L,C,V confirmed
 - CCMonthCapture XAUUSD t500 20201002-20261113.csv: 7 fields date,time,O,H,L,C,V confirmed
 - CCMonthCapture XAUUSD t500 20210101-20261113.csv: 7 fields date,time,O,H,L,C,V confirmed
 - CCMonthCapture XAUUSD t750 20261105-20261203.csv: 7 fields date,time,O,H,L,C,V confirmed
@@ -76,7 +78,7 @@ Timezone evidence (finest timeframe t100): UTC: session-open days (first bar aft
 
 ## CROSS-VALIDATION
 
-- same-timeframe overlaps: h4 10005/10005 identical; t100 2927/2927 identical; t500 380509/380509 identical
+- same-timeframe overlaps: h4 10005/10005 identical; t100 47554/47554 identical; t500 380509/380509 identical
 - t500 vs groups-of-5 t100, phase 2: 5129/5129 exact OHLCV matches (2026-11-01 23:03:44 .. 2026-11-13 21:56:08)
 - t500 vs groups-of-5 t100, phase 3: 375380/375380 exact OHLCV matches (2021-01-03 23:05:32 .. 2026-10-30 20:51:49)
 - t500 bars reproducible from t100 overall: 380509/390619 (97.41%); remainder = t500 tail beyond t100 end + phase-boundary groups
@@ -148,7 +150,6 @@ Timezone evidence (finest timeframe t100): UTC: session-open days (first bar aft
 - Gap threshold per timeframe = max(6h, 2.5x median inter-bar gap). Class: weekend = Thu/Fri/Sat -> Sun/Mon 40-80h (intraday DST-adjusted 48-50h: 49h + Sun-Fri UTC offset, 4h EDT / 5h EST); holiday = span covers a computed US federal holiday 1998-2026 (Good Friday via computus, observance shifts, + 2025-01-09); else UNEXPLAINED (each listed). Hole map: zero-bar dates in [first,last] excl. Saturdays + listed holidays.
 - Bad ticks (instrument-scaled, % of price): |dClose| > 1.5% of prev close (across_gap if gap > threshold), wick (H-L) > 2.5% of close, H or C == next session's reopen open (3dp) after such a gap (feed-contamination class). All flagged -> anomalies.csv; nothing deleted or fixed.
 - Cross-validation: same-timeframe overlap equality; t500 = groups of 5 consecutive t100 (all 5 phases swept from file start, exact OHLCV + span); t300 = groups of 3; t100/t750 vs groups of 100/750 t1 ticks (mid and bid); daily H/L of finest frame vs h4/d1 under BOTH day definitions: printed date and DST-aware session day (open 22:00 UTC EDT / 23:00 UTC EST); --synth-t500 builds t500 from t100 groups of 5 phase 0, marked SYNTHETIC (on XAUUSD native t500 matched phase 3, 375380/375380 exact, so synthetic phase-0 grid is not bit-identical to the native chart).
-- Digest: per-year bars/day, implied ticks/day = bars/day x tick size, median min/bar, avg/median range and % of close; cost ratio = spread / avg range (base 0.065, stress 0.3 per unit = 6.5/30.0 pips); hourly density on printed hours; Feb-Mar 2026 blowoff/crash metrics; weekend seam drift = reopen - prior close. Timezone: session-open first-bar hour histogram of finest timeframe vs the 21:00/22:00 UTC boundary (DST-shifting).
-- Budget: REPORT.md hard-capped at 15 KB (long lists truncated here; full detail in receipt.json / anomalies.csv). Prices 3dp, percentages 2dp, timestamps full date
+- Digest: per-year bars/day, implied ticks/day = bars/day x tick size, median min/bar, avg/median range and % of close; cost ratio = spread / avg range (base 0.065, stress 0.3 per unit = 6.5/30.0 pips); hourly density on printed hours; Feb-Mar 2026 blowoff/crash metrics; weekend s
 
 [truncated at 15 KB budget; full detail in receipt.json / anomalies.csv]
